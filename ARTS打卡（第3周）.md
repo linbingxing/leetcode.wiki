@@ -1,11 +1,11 @@
-**一、Algorithm **
-[无重复字符的最长子串](https://github.com/linbingxing/leetcode/blob/master/leetcode-sample/src/main/java/com/lbx/leetcode/LengthOfLongestSubstring.java)
+一、Algorithm 
+     [无重复字符的最长子串](https://github.com/linbingxing/leetcode/blob/master/leetcode-sample/src/main/java/com/lbx/leetcode/LengthOfLongestSubstring.java)
 
-**二、Review **
-     再见 Docker 作者认为，Docker 作为一家公司已经失败，作为一种技术，也即将被其他容器技术取代。
+二、Review 
+     [97 Things Every Programmer Should Know](https://97-things-every-x-should-know.gitbooks.io/97-things-every-programmer-should-know/content/en/index.html)。从陈浩老师的程序员练级攻略：程序员修养文章中提到，97 个非常不错的编程方面的建议。
 
-**三、Tip **
-   如何学习查看Spring源码
+三、Tip 
+   最近在看陈浩老师的专题中，感受很多，需要思考自己如何基础，全面的学习
 
-**四、Share **
-   eureka安全账号配置
+四、Share 
+   欠债中、、、打算分享docker相关知识
