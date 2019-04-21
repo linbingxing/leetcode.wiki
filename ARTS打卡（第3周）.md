@@ -2,7 +2,8 @@
      [无重复字符的最长子串](https://github.com/linbingxing/leetcode/blob/master/leetcode-sample/src/main/java/com/lbx/leetcode/LengthOfLongestSubstring.java)
 
 二、Review 
-     [97 Things Every Programmer Should Know](https://97-things-every-x-should-know.gitbooks.io/97-things-every-programmer-should-know/content/en/index.html)。从陈浩老师的程序员练级攻略：程序员修养文章中提到，97 个非常不错的编程方面的建议。
+     
+    [97 Things Every Programmer Should Know](https://97-things-every-x-should-know.gitbooks.io/97-things-every-programmer-should-know/content/en/index.html)。从陈浩老师的程序员练级攻略：程序员修养文章中提到，97 个非常不错的编程方面的建议。
 
 三、Tip 
    最近在看陈浩老师的专题中，感受很多，需要思考自己如何基础，全面的学习
